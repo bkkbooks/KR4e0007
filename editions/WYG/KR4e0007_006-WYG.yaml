@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0007/WYG/v1/juan/6
+seq: 6
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0007_WYG_006-1a, image: WYG1225/WYG1225-0530c.png}
+body:
+  text: 鳳池吟稿巻六明汪廣洋撰七言長律上夀節鉞專征握帝符東南黎獻望來蘇長驅白日浮雲浄直掃滄江積翳無紫極髙秋逢電繞彤霞清曉聽嵩呼諸侯玉帛承筐篚殊譯河山入版圖五福載陳昭往昔百男重頌溥歡娛不期赫赫銘彜鼎况乃乾乾究典謨虚席每延多士語解衣終見逺人孚周家仁厚流芳盛端與明時作範模大祀圜丘喜甘露降應制至節圜丘祀顥穹先期法駕幸齋宫山紆紫氣排雙闕日射紅雲擁六龍八表清明羣動喜一誠感格百靈從露埀甘液凝珠顆松偃香蕤合翠幪凡物均霑神物化天心允與帝心通絶勝寳甕陳終夕奚待金莖倚半空漢苑醴泉非㫖美梁園瑞雪謾形容小臣際遇承恩澤涓滴何能答九重鳳池吟稿巻六
+  hash: sha256:fb1b1cbb14b0209d912831bb4d648bc65908a7fb9b1858807176ee186acffbff
+metadata:
+  title: 鳯池吟稿
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-25 00:16:00.007100'
+  juan_title: 卷六
+  source:
+    repository: kanripo
+    path: KR4e0007/KR4e0007_006.txt
+hash: sha256:4d8e0cf404e5b04794a7a1846227ffc01951f4850d9edd9b047eabf0cf3a0a82
